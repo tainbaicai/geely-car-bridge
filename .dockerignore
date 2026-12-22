@@ -1,0 +1,12 @@
+.git
+__pycache__
+*.pyc
+*.md
+*.log
+ha/
+deploy/
+state.json
+state.json.bak*
+tsp_session.json
+api_token.txt
+sign_state.json

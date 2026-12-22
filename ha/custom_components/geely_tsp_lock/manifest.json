@@ -1,0 +1,11 @@
+{
+  "domain": "geely_tsp_lock",
+  "name": "Geely TSP Lock",
+  "version": "1.0.0",
+  "documentation": "https://local/geely-tsp",
+  "issue_tracker": "https://local/geely-tsp",
+  "dependencies": [],
+  "codeowners": [],
+  "requirements": [],
+  "iot_class": "local_polling"
+}

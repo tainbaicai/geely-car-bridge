@@ -1,0 +1,19 @@
+# 个人运行文件（含登录态 / 口令，严禁提交）
+state.json
+state.json.tmp
+state.json.bak*
+tsp_session.json
+api_token.txt
+sign_state.json
+sign_state.json.tmp
+
+# 捕获 / 调试产物
+*.log
+capture/
+cap_secure/
+__pycache__/
+*.pyc
+*.bak
+*.orig
+.DS_Store
+.workbuddy/
