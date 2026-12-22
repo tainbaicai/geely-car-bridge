@@ -1,0 +1,17 @@
+services:
+  geely-tsp:
+    image: python:3.12-slim
+    container_name: geely-tsp
+    network_mode: host
+    restart: unless-stopped
+    working_dir: /app
+    command: ["python3", "/app/server.py"]
+    volumes:
+      - ./:/app
+    environment:
+      GEELY_SIGN_SALT: ${GEELY_SIGN_SALT:-}
+      GEELY_SIGN_CID: ${GEELY_SIGN_CID:-}
+      GEELY_CA_KEY: ${GEELY_CA_KEY:-}
+      GEELY_CA_SECRET: ${GEELY_CA_SECRET:-}
+      GEELY_CA_APPCODE: ${GEELY_CA_APPCODE:-GEELY_APPCODE_MAIN}
+      GEELY_HOME_COOKIE_VALUE: ${GEELY_HOME_COOKIE_VALUE:-}
